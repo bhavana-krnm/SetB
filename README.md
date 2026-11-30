@@ -117,8 +117,9 @@ values(101,'Bhavana',21,'AI',90);
 - MySQL Database Management
 - JDBC Connectivity
 - CRUD Operations
-## Author
-Bhavana
 - Method Overriding
 - MySQL Database Management
-- JDBC 
+- JDBC
+
+## Author
+Bhavana 
