@@ -1,0 +1,11 @@
+1. Create database college_db;
+2. create table students(
+    student_id INT,
+    student_name VARCHAR(100),
+    age	INT,
+    department VARCHAR(50),
+    marks DOUBLE
+    );
+3. insert into students values(101,'Bhanaa',24,'AI',79.0);
+4. select * from students where marks>75;
+5. update students set marks=90 where student_id=101;
